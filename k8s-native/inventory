@@ -1,12 +1,19 @@
 [Jenkins]
-rizky ansible_host=ip-laptop2 ansible_user=user-laptop2 ansible_password=$password-laptop2
+rizky ansible_host=$ip-laptop2 ansible_user=user-laptop2 ansible_password=$password-laptop2
 
-[masters]
-k8s-master ansible_host=ip-node-master ansible_user=user-node ansible_password=$password-node
+[masters_jakarta]
+k8s-master ansible_host=$node-ip ansible_user=user-node ansible_password=$your-password
 
-[workers]
-k8s-worker1 ansible_host=ip-node-worker1 ansible_user=user-node ansible_password=$password-node
-k8s-worker2 ansible_host=ip-node-worker2 ansible_user=user-node ansible_password=$password-node
+[workers_jakarta]
+k8s-worker1-jakarta ansible_host=$node-ip ansible_user=user-node ansible_password=$your-password
+k8s-worker2-jakarta ansible_host=$node-ip ansible_user=user-node ansible_password=$your-password
+
+[masters_bandung]
+k8s-master-bandung ansible_host=$node-ip ansible_user=user-node ansible_password=$your-password
+
+[workers_bandung]
+k8s-worker1-bandung ansible_host=$node-ip ansible_user=user-node ansible_password=$your-password
+k8s-worker2-bandung ansible_host=$node-ip ansible_user=user-node ansible_password=$your-password
 
 
 [all:vars]
