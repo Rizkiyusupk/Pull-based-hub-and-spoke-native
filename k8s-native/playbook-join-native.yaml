@@ -1,5 +1,5 @@
 - name: join to cluster
-  hosts: masters
+  hosts: masters_
   become: yes
 
   tasks:
@@ -19,7 +19,7 @@
         join_command: "{{ join_command_output.stdout }}"
 
 - name: workers join to cluster
-  hosts: workers
+  hosts: workers_
   become: yes
   tasks:
     - name: join cluster
