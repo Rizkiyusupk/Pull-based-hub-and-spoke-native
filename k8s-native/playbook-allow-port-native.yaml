@@ -1,5 +1,5 @@
 - name: activate ufw
-  hosts: masters,workers
+  hosts: masters_,workers_
   become: yes
 
   tasks:
@@ -20,7 +20,7 @@
         proto: tcp
 
 - name: allow port
-  hosts: workers
+  hosts: workers_
   become: yes
 
   tasks:
@@ -36,7 +36,7 @@
         proto: tcp
 
 - name: allow port2
-  hosts: masters
+  hosts: masters_
   become: yes
 
   tasks:
@@ -56,7 +56,7 @@
         rule: allow
         proto: tcp
 - name: daemon-reload
-  hosts: masters,workers
+  hosts: masters_,workers_
   become: yes
 
   tasks:
@@ -65,7 +65,7 @@
         daemon_reload: true
 
 - name: enable ufw
-  hosts: masters,workers
+  hosts: masters_,workers_
   become: true
 
   tasks:
