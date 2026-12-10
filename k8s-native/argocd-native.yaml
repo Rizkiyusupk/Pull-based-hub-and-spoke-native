@@ -1,5 +1,5 @@
 - name: install argocd
-  hosts: masters
+  hosts: masters_
   become: yes
 
   tasks:
