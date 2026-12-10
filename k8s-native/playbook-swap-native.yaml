@@ -1,5 +1,5 @@
 - name: disable swap permanent
-  hosts: masters,workers
+  hosts: masters_,workers_
   become: yes
   tasks:
     - name: comment out entri swap di fstab
