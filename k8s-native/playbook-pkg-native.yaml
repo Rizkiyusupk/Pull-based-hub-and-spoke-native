@@ -1,5 +1,5 @@
 - name: install cri
-  hosts: masters,workers
+  hosts: masters_,workers_
   become: yes
   tasks:
     - name: Install prerequisite packages
