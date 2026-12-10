@@ -1,5 +1,5 @@
 - name: install kubernetes package
-  hosts: masters,workers
+  hosts: masters_,workers_
   become: yes
 
   tasks:
